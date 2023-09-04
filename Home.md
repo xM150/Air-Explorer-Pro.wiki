@@ -17,6 +17,9 @@ Bước 3: add account và sử dụng
 • Cách làm tự động (script trên windows).
 Bước 1: Cài đặt airexplorer phiên bản mới nhất từ trang chủ và active license bình thường.
 Bước 2: Tải và chạy script sau Block Firewall. Script sẽ tự động tìm địa chỉ ip và block địa chỉ [airexplorer.net] (cơ chế theo bước 2 cách 2 nhưng là tự động + set quyền ngăn không cho xóa file license)
+
+https://github.com/xM150/Air-Explorer-Pro/blob/main/Block-Firewall
+
 Note. Sau khi chạy xong thì trên màn hình script có thể sẽ có chỗ nhập email + license để unlock license code luôn (nếu máy có sẵn curl).
 
 Nguồn: [#trunghieuth10]
